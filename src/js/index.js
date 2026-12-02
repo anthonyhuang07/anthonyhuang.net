@@ -77,7 +77,7 @@ async function setRandomBackground() { // replace old manual background selectio
   if (!bgDiv) return;
 
   const folder = new URL("/assets/backgrounds/", location.origin);
-  let image = new URL("0.webp", folder);
+  let image = new URL("HongKong.jpg", folder);
   try {
     const response = await fetch(folder, { cache: "no-store" });
     if (!response.ok) throw new Error(`Background listing returned ${response.status}`);
@@ -90,7 +90,14 @@ async function setRandomBackground() { // replace old manual background selectio
   } catch (error) {
     console.warn("Could not read the backgrounds folder", error);
   }
-  bgDiv.style.backgroundImage = `url("${image.href}")`;
+  const wallpaper = new Image();
+  wallpaper.src = image.href;
+  try {
+    await wallpaper.decode();
+    bgDiv.style.backgroundImage = `url("${image.href}")`;
+  } catch (error) {
+    console.warn("Could not load wallpaper", image.href, error);
+  }
 }
 
 document.addEventListener("DOMContentLoaded", () => {
