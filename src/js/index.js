@@ -58,7 +58,7 @@ function hideAppView(){
 
 function cycleName(){
   const nameEl = document.querySelector("#name");
-  const names = ["Anthony Huang", "黄嘉言", "アンソニー", "황가언"];
+  const names = ["Anthony Huang", "黄嘉言", "アンソニー"];
   let index = 0;
   const fadeDuration = 500;
   setInterval(() => {
@@ -72,17 +72,28 @@ function cycleName(){
   }, 3000);
 }
 
-document.addEventListener("DOMContentLoaded", () => {
-  const backgrounds = [
-    "/assets/backgrounds/0.webp",
-    "/assets/backgrounds/1.webp",
-    "/assets/backgrounds/2.webp",
-    "/assets/backgrounds/3.webp",
-  ];
-  const randomBg = backgrounds[Math.floor(Math.random() * backgrounds.length)];
+async function setRandomBackground() { // replace old manual background selection – written by codex
   const bgDiv = document.getElementById("bg");
-  if (bgDiv) {
-    bgDiv.style.backgroundImage = `url('${randomBg}')`;
+  if (!bgDiv) return;
+
+  const folder = new URL("/assets/backgrounds/", location.origin);
+  let image = new URL("0.webp", folder);
+  try {
+    const response = await fetch(folder, { cache: "no-store" });
+    if (!response.ok) throw new Error(`Background listing returned ${response.status}`);
+    const listing = new DOMParser().parseFromString(await response.text(), "text/html");
+    const images = Array.from(listing.querySelectorAll("a[href]"), link =>
+      new URL(link.getAttribute("href"), folder)
+    ).filter(url => url.origin === folder.origin && url.pathname.startsWith(folder.pathname) &&
+      /^[^/]+\.(avif|gif|jpe?g|png|svg|webp)$/i.test(url.pathname.slice(folder.pathname.length)));
+    if (images.length) image = images[Math.floor(Math.random() * images.length)];
+  } catch (error) {
+    console.warn("Could not read the backgrounds folder", error);
   }
+  bgDiv.style.backgroundImage = `url("${image.href}")`;
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+  setRandomBackground();
   cycleName();
 });

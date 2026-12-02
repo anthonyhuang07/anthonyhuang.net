@@ -6,9 +6,14 @@
       "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Translinkexpo.svg/960px-Translinkexpo.svg.png"
     },
     "Ontario IB Mark Converter": {
-      "description": "Converts your Raw IB Mark to a Converted OSSD Mark.",
+      "description": "Converts your Raw IB Mark to a Converted OSSD Mark. 20K+ Google clicks in a year!",
       "link": "https://ibconverter.com/",
       "icon": "https://www.ibschoolsofontario.ca/wp-content/uploads/2018/12/IB-world-shools-1.png"
+    },
+    "anthonyhuang.net": {
+      "description": "This website! It is also a showcase of my full-stack development skills!",
+      "link": "https://github.com/anthonyhuang07/anthonyhuang.net",
+      "icon": "/assets/icons/eleFHDant.png"
     },
     "PomodoPro": {
       "description": "A minimalistic and customizable Pomodoro experience.",
@@ -25,7 +30,7 @@
     "China 2026 Vlogs": {
       "description": "Vlogs of my trip to China in 2026, exploring 9 cities in 3 weeks.",
       "link": "https://www.youtube.com/playlist?list=PLuv-sOMZf_O-Piyx9qDapukKzwzxOQbkl",
-      "icon": "/assets/icons/me.jpg"
+      "icon": "/assets/aboutme/chongqing.jpg"
     },
     "University Assignment Tracker": {
       "description": "An assignment tracker I made in Google Sheets to track due dates and grades, along with a GPA Tracker.",
