@@ -5,15 +5,20 @@
       "link": "https://railsoundatlas.org",
       "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Translinkexpo.svg/960px-Translinkexpo.svg.png"
     },
-    "Ontario IB Mark Converter": {
-      "description": "Converts your Raw IB Mark to a Converted OSSD Mark. 20K+ Google clicks in a year!",
-      "link": "https://ibconverter.com/",
-      "icon": "https://www.ibschoolsofontario.ca/wp-content/uploads/2018/12/IB-world-shools-1.png"
-    },
     "anthonyhuang.net": {
       "description": "This website! It is also a showcase of my full-stack development skills!",
       "link": "https://github.com/anthonyhuang07/anthonyhuang.net",
       "icon": "/assets/icons/eleFHDant.png"
+    },
+    "Japan Rail Traverse": {
+      "description": "An interactive StoryMap documenting a traverse across Japan using only local trains.",
+      "link": "https://storymaps.arcgis.com/stories/c91571f359804e8aa59516c10213dcb2",
+      "icon": "https://www.esri.com/content/dam/esrisites/en-us/common/icons/product-logos/StoryMaps.png"
+    },
+    "Ontario IB Mark Converter": {
+      "description": "Converts your Raw IB Mark to a Converted OSSD Mark. 20K+ Google clicks in a year!",
+      "link": "https://ibconverter.com/",
+      "icon": "https://www.ibschoolsofontario.ca/wp-content/uploads/2018/12/IB-world-shools-1.png"
     },
     "PomodoPro": {
       "description": "A minimalistic and customizable Pomodoro experience.",
